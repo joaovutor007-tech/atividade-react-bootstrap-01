@@ -1,16 +1,16 @@
-# React + Vite
+# Painel de Treino e Rotina de Estudos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto desenvolvido em **React JS** com **Vite** e estilizado com **Bootstrap**, referente à **Atividade Prática 01** de Desenvolvimento Web.
 
-Currently, two official plugins are available:
+## Sobre o Projeto
+A aplicação apresenta um painel de **Perfil de Treino e Rotina de Estudos**, organizado em componentes reutilizáveis e utilizando classes e estruturas prontas do Bootstrap (`card`, `badge`, `alert`, `list-group` e `btn`), além de interação com estado (`useState`) para alternar frases de foco e disciplina.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Estrutura de Componentes
+* `src/components/Cabecalho.jsx`: Cabeçalho principal com título, selo e apresentação da rotina.
+* `src/components/CartaoPerfil.jsx`: Cartão de perfil com metas de estudo e treino, alerta dinâmico e botão interativo.
+* `src/components/Rodape.jsx`: Rodapé institucional com créditos da aplicação.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Como Executar Localmente
+1. Clone o repositório:
+   ```bash
+   git clone [https://github.com/joaovutor007-tech/atividade-react-bootstrap-01.git](https://github.com/joaovutor007-tech/atividade-react-bootstrap-01.git)
